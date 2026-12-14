@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Keep the sales page at `/` with section anchors; this service uses a single consultation narrative.
+- All booking controls link directly to the business WhatsApp with an encoded introductory message; no form or stored lead flow is needed.
+- Use semantic color and typography tokens in `src/styles.css`; the visual direction is a restrained diagnostic lightbox.
+- Generated page imagery uses a Lovable asset pointer; no raw media belongs in the repository.
+- FAQ uses native details/summary for keyboard support and a usable server-rendered page.
