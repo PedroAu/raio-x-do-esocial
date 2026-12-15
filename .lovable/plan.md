@@ -23,9 +23,10 @@ Atualizar a seção “Quem assina o laudo” com esta apresentação:
 >
 > Especialista em Direito do Trabalho e Previdenciário e em Direito Empresarial, atua com eSocial, auditoria de folha de pagamento, compliance trabalhista e rotinas de Departamento Pessoal.
 >
-> Diretora da RH Cursos e Treinamento Empresarial, capacita gestores, servidores públicos e profissionais de RH/DP, unindo profundidade técnica a uma linguagem clara e aplicada à rotina de órgãos públicos e empresas privadas.
+> Diretora da RH Cursos e Soluções, capacita gestores, servidores públicos e profissionais de RH/DP, unindo profundidade técnica a uma linguagem clara e aplicada à rotina de órgãos públicos e empresas privadas.
 
-- Incluir os destaques “29+ anos de atuação”, “19+ anos como instrutora” e “OAB-DF 13.220”, todos sustentados pelo currículo enviado.
+- Incluir os destaques “29+ anos de atuação” e “19+ anos como instrutora”, sustentados pelo currículo enviado.
+- Não exibir o número da OAB.
 - Remover o aviso de biografia pendente.
 - Não acrescentar resultados, títulos ou experiências que não constam no material fornecido.
 
